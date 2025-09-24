@@ -1,0 +1,5 @@
+Test.ipynb
+
+.venv/
+.ipynb_checkpoints/
+.env
